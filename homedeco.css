@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f0d9c7;
+    padding: 60px 20px;
+}
+
+.main {
+    background-color: #ffffff;
+    width: 1100px;
+     margin: 0 auto;
+    padding: 50px;
+    box-shadow: -10px 10px 5px gray; 
+}
+
+.grid {
+    width: 150px; 
+    height: 300px;
+    float: left;  
+    margin: 20px;
+}
+.number {
+    font-size: 50px;
+    font-family: "Montserrat Alternates", sans-serif;
+    font-weight: 600;
+    color: #053329;
+    margin-bottom: 15px;
+}
+
+.image {
+    width: 150px;
+    margin-bottom: 15px;
+}
+.image img {
+    width: 150px;
+    height: 200px;
+    display: block; 
+}
+
+.title {
+    font-size: 13px;
+    color: #444444;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    font-size: 12px;
+    color: #888888;
+}
+
+.clear-float {
+    clear: both;
+}
+
+.bar {
+    width: 91%;
+    height: 6px;
+    margin-top: 30px;
+    margin-left: 20px;
+    
+    background: linear-gradient(to right, 
+        #C5D1CE 0%, #C5D1CE 20%, 
+        #9EB0AB 20%, #9EB0AB 40%, 
+        #728B85 40%, #728B85 60%, 
+        #46665F 60%, #46665F 80%, 
+        #053329 80%, #053329 100%
+    );
+}

@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+body {
+    background-color: rgb(210, 215, 169);
+}
+
+.main{
+    width: 1000px;
+    height: 500px;    
+    background-color: white;
+    display: flex;
+}
+
+.main img{
+    width: 150px;
+    height: 200px;
+}
+
+.main .furimg{
+    width: 200px;
+    height: 300px;
+}
+.main p{
+    width: 150px;
+    font-family: "Playfair Display", serif;
+}
+
+
+.line{
+    width: 1000px;
+    height: 20px;
+    background-color: aqua;
+}
